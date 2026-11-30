@@ -51,14 +51,42 @@ jobs:
         name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          token: ${{ secrets.BOT_GITHUB_TOKEN }}
+          # The render step must not be able to read any checkout
+          # credential (dezren39/dezren39#23): check out with the
+          # default token and do not persist it. The bot push
+          # credential is configured only after rendering, below.
+          persist-credentials: false
       -
-        uses: muesli/readme-scribe@d2f6ab32d6b9f5b59941fe782d6c7e6499a37fe4
-        with:
-          template: templates/README.md.tpl
-          writeTo: README.md
+        name: Render README (markscribe, digest-pinned)
+        # Previously this used muesli/readme-scribe@d2f6ab3, whose
+        # action.yml runs docker://fribbledom/markscribe with no tag
+        # or digest (mutable latest) while holding a token. Run the
+        # same markscribe invocation the action used
+        # (-write <writeTo> <template>) against an immutable digest
+        # instead (dezren39/dezren39#23). Digest verified against
+        # Docker Hub 2026-11-30 (latest tag, unchanged since
+        # 2021-06-22); bump it only by reviewed PR.
+        run: >-
+          docker run --rm
+          -v "$GITHUB_WORKSPACE:/work"
+          -w /work
+          -e GITHUB_TOKEN
+          fribbledom/markscribe@sha256:97576ac6779e1be65eb9a11a241f5b873b4eae065cd9a9e1f1241add2cae60f4
+          -write README.md templates/README.md.tpl
         env:
           GITHUB_TOKEN: ${{ secrets.USER_GITHUB_TOKEN }}
+      -
+        name: Configure push credential (post-render only)
+        if: github.event_name != 'pull_request'
+        # The bot credential enters .git/config only now that the
+        # render step has finished, so the container above never had
+        # access to it. Same extraheader mechanism actions/checkout
+        # itself uses for persisted credentials.
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_GITHUB_TOKEN }}
+        run: |
+          header="$(printf 'x-access-token:%s' "$BOT_TOKEN" | base64 -w0)"
+          git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $header"
       -
         uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
         if: github.event_name != 'pull_request'
