@@ -4,16 +4,16 @@ most of my code is in private repos sorry not sorry git commit graphs aren't rea
 
 ## <span aria-hidden="true">👷</span> Check out what I'm currently working on
 
-- [developing-today/code](https://github.com/developing-today/code) (today)
-- [developing-today/opencode-mirror](https://github.com/developing-today/opencode-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today-forks/opencode; managed by infra/github-backup. (1 day ago)
-- [developing-today/openchamber-mirror](https://github.com/developing-today/openchamber-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today-forks/openchamber; managed by infra/github-backup. (1 day ago)
-- [dezren39/darwin-nix](https://github.com/dezren39/darwin-nix) (1 day ago)
-- [dezren39/quiet-harbor-41](https://github.com/dezren39/quiet-harbor-41) (1 day ago)
-- [developing-today/pki](https://github.com/developing-today/pki)<span aria-hidden="true"> - </span>Fleet PKI public artifacts: certificates, chains, CRLs (published by fleet cert publish; see developing-today/code #9155) (2 days ago)
-- [developing-today/code-mirror](https://github.com/developing-today/code-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today/code; managed by infra/github-backup. (1 week ago)
-- [developing-today/fleet-mirror](https://github.com/developing-today/fleet-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today/fleet; managed by infra/github-backup. (1 week ago)
-- [dezren39/fleet](https://github.com/dezren39/fleet)<span aria-hidden="true"> - </span>Umbrella repo: the developing-today fleet as git submodules, one devcontainer/Codespace (with prebuilds) for the whole fleet. (1 week ago)
-- [developing-today/nix-cache](https://github.com/developing-today/nix-cache)<span aria-hidden="true"> - </span>Nix binary cache on Cloudflare: Workers &#43; R2 &#43; KV &#43; D1 &#43; Queues &#43; Cron (1 week ago)
+- [developing-today/code](https://github.com/developing-today/code) (1 day ago)
+- [developing-today/code-mirror](https://github.com/developing-today/code-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today/code; managed by infra/github-backup. (1 day ago)
+- [developing-today/opencode-mirror](https://github.com/developing-today/opencode-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today-forks/opencode; managed by infra/github-backup. (2 days ago)
+- [dezren39/darwin-nix](https://github.com/dezren39/darwin-nix) (3 days ago)
+- [developing-today/openchamber-mirror](https://github.com/developing-today/openchamber-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today-forks/openchamber; managed by infra/github-backup. (4 days ago)
+- [dezren39/quiet-harbor-41](https://github.com/dezren39/quiet-harbor-41) (4 days ago)
+- [developing-today/pki](https://github.com/developing-today/pki)<span aria-hidden="true"> - </span>Fleet PKI public artifacts: certificates, chains, CRLs (published by fleet cert publish; see developing-today/code #9155) (5 days ago)
+- [developing-today/fleet-mirror](https://github.com/developing-today/fleet-mirror)<span aria-hidden="true"> - </span>Plain Git mirror of developing-today/fleet; managed by infra/github-backup. (2 weeks ago)
+- [dezren39/fleet](https://github.com/dezren39/fleet)<span aria-hidden="true"> - </span>Umbrella repo: the developing-today fleet as git submodules, one devcontainer/Codespace (with prebuilds) for the whole fleet. (2 weeks ago)
+- [developing-today/nix-cache](https://github.com/developing-today/nix-cache)<span aria-hidden="true"> - </span>Nix binary cache on Cloudflare: Workers &#43; R2 &#43; KV &#43; D1 &#43; Queues &#43; Cron (2 weeks ago)
 - [developing-today/opencode-auto-continue](https://github.com/developing-today/opencode-auto-continue)<span aria-hidden="true"> - </span>OpenCode plugin that auto-sends &#39;continue&#39; when bad request (400) errors occur (2 weeks ago)
 - [developing-today/hardware-doc](https://github.com/developing-today/hardware-doc) (2 weeks ago)
 - [developing-today/zettel](https://github.com/developing-today/zettel) (2 weeks ago)
@@ -40,11 +40,11 @@ most of my code is in private repos sorry not sorry git commit graphs aren't rea
 
 ## <span aria-hidden="true">🚀</span> Latest releases I've contributed to
 
-- [openchamber/openchamber](https://github.com/openchamber/openchamber) ([v2.10.1](https://github.com/openchamber/openchamber/releases/tag/v2.10.1), 2 days ago)<span aria-hidden="true"> - </span>Agentic Development Environment based on OpenCode AI agent
-- [developing-today/code](https://github.com/developing-today/code) ([id-launchpad-v0.9.0](https://github.com/developing-today/code/releases/tag/id-launchpad-v0.9.0), 2 days ago)
+- [developing-today/code](https://github.com/developing-today/code) ([id-launchpad-v0.10.0](https://github.com/developing-today/code/releases/tag/id-launchpad-v0.10.0), today)
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) ([v2.11.0](https://github.com/openchamber/openchamber/releases/tag/v2.11.0), 1 day ago)<span aria-hidden="true"> - </span>Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
 - [developing-today/opencode-auto-continue](https://github.com/developing-today/opencode-auto-continue) ([latest](https://github.com/developing-today/opencode-auto-continue/releases/tag/latest), 2 weeks ago)<span aria-hidden="true"> - </span>OpenCode plugin that auto-sends &#39;continue&#39; when bad request (400) errors occur
-- [developing-today-forks/onnxruntime-src](https://github.com/developing-today-forks/onnxruntime-src) ([v1.31.1](https://github.com/developing-today-forks/onnxruntime-src/releases/tag/v1.31.1), 3 weeks ago)<span aria-hidden="true"> - </span>Source mirror of microsoft/onnxruntime release tarballs (submodules included) for Nix builds; upstream returns 404 since 2026-11-18
-- [vtemian/octto](https://github.com/vtemian/octto) ([v0.5.0](https://github.com/vtemian/octto/releases/tag/v0.5.0), 3 weeks ago)<span aria-hidden="true"> - </span>Interactive brainstorming UI for OpenCode agents - multi-question forms, decisions, and real-time feedback
+- [developing-today-forks/onnxruntime-src](https://github.com/developing-today-forks/onnxruntime-src) ([v1.31.1](https://github.com/developing-today-forks/onnxruntime-src/releases/tag/v1.31.1), 4 weeks ago)<span aria-hidden="true"> - </span>Source mirror of microsoft/onnxruntime release tarballs (submodules included) for Nix builds; upstream returns 404 since 2026-11-18
+- [vtemian/octto](https://github.com/vtemian/octto) ([v0.5.0](https://github.com/vtemian/octto/releases/tag/v0.5.0), 4 weeks ago)<span aria-hidden="true"> - </span>Interactive brainstorming UI for OpenCode agents - multi-question forms, decisions, and real-time feedback
 - [pubky/mainline](https://github.com/pubky/mainline) ([v8.0.1](https://github.com/pubky/mainline/releases/tag/v8.0.1), 2 months ago)<span aria-hidden="true"> - </span>Simple, robust, BitTorrent&#39;s Mainline DHT implementation
 - [rohoswagger/ez-stack](https://github.com/rohoswagger/ez-stack) ([v0.3.4](https://github.com/rohoswagger/ez-stack/releases/tag/v0.3.4), 4 months ago)<span aria-hidden="true"> - </span>The Stacked PR CLI for agents - Manage worktrees, atomic PRs, and more all from the CLI
 - [automerge/automerge-swift](https://github.com/automerge/automerge-swift) ([0.7.2](https://github.com/automerge/automerge-swift/releases/tag/0.7.2), 1 year ago)<span aria-hidden="true"> - </span>Swift language bindings presenting Automerge
