@@ -88,7 +88,7 @@ jobs:
           header="$(printf 'x-access-token:%s' "$BOT_TOKEN" | base64 -w0)"
           git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $header"
       -
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7
         if: github.event_name != 'pull_request'
         with:
           branch: main
